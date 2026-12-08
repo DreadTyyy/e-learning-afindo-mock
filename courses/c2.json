@@ -1,0 +1,46 @@
+{
+    "data": [
+        {
+            "id": "c2-l1",
+            "title": "Why R?",
+            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.3.02_300k.mp4",
+            "duration": 330            
+        },
+        {
+            "id": "c2-l2",
+            "title": "Getting Started in R",
+            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.3.04_300k.mp4",
+            "duration": 430            
+        },
+        {
+            "id": "c2-l3",
+            "title": "Vectors and Data Frames",
+            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.3.02_300k.mp4",
+            "duration": 120            
+        },
+        {
+            "id": "c2-l4",
+            "title": "Loading Data Files",
+            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.3.04_300k.mp4",
+            "duration": 400            
+        },
+        {
+            "id": "c2-l5",
+            "title": "Data Analysis - Summary Statistics and Scatterplots",
+            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.3.04_300k.mp4",
+            "duration": 303            
+        },
+        {
+            "id": "c2-l6",
+            "title": "Data Analysis - Plots and Summary Tables",
+            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.3.02_300k.mp4",
+            "duration": 303            
+        },
+        {
+            "id": "c2-l7",
+            "title": "Saving with Script Files",
+            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.3.04_300k.mp4",
+            "duration": 343            
+        }
+    ]
+}
