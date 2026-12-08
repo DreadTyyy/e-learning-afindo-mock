@@ -1,0 +1,23 @@
+{
+    "data": [
+        {
+            "id": "c1",
+            "title": "Dasar Pemrograman Dart",
+            "description": "Mempelajari sintaks dasar Dart sebagai bekal membangun aplikasi Flutter.",
+            "instructor": "Rina Wijaya",
+            "thumbnailUrl": null,
+            "lessons": [
+                {
+                    "id": "c1-l1",
+                    "title": "Variabel dan Tipe Data",
+                    "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/butterfly.mp4"
+                },
+                {
+                    "id": "c1-l2",
+                    "title": "Percabangan dan Perulangan",
+                    "videoUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/bee.mp4"
+                }
+            ]
+        }
+    ]
+}
