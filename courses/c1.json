@@ -3,37 +3,37 @@
         {
             "id": "c1-l1",
             "title": "Introduction to The Analytics Edge",
-            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.2.01_300k.mp4",
+            "videoUrl": "https://github.com/DreadTyyy/e-learning-afindo-mock/blob/main/videos/MIT15_071S17_Session_1.2.01_300k.mp4",
             "duration": 300
         },
         {
             "id": "c1-l2",
             "title": "Example 1 - IBM Watson",
-            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.2.02_300k.mp4",
+            "videoUrl": "https://github.com/DreadTyyy/e-learning-afindo-mock/blob/main/videos/MIT15_071S17_Session_1.2.02_300k.mp4",
             "duration": 185
         },
         {
             "id": "c1-l3",
             "title": "Example 2 - eHarmony",
-            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.2.01_300k.mp4",
+            "videoUrl": "https://github.com/DreadTyyy/e-learning-afindo-mock/blob/main/videos/MIT15_071S17_Session_1.2.01_300k.mp4",
             "duration": 500
         },
         {
             "id": "c1-l4",
             "title": "Example 3 - The Framingham Heart Study",
-            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.2.02_300k.mp4",
+            "videoUrl": "https://github.com/DreadTyyy/e-learning-afindo-mock/blob/main/videos/MIT15_071S17_Session_1.2.02_300k.mp4",
             "duration": 252
         },
         {
             "id": "c1-l5",
             "title": "Example 4 - D2Hawkeye",
-            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.2.01_300k.mp4",
+            "videoUrl": "https://github.com/DreadTyyy/e-learning-afindo-mock/blob/main/videos/MIT15_071S17_Session_1.2.01_300k.mp4",
             "duration": 260
         },
         {
             "id": "c1-l6",
             "title": "This Class",
-            "videoUrl": "https://https://github.com/DreadTyyy/e-learning-afindo-mock/videos/MIT15_071S17_Session_1.2.02_300k.mp4",
+            "videoUrl": "https://github.com/DreadTyyy/e-learning-afindo-mock/blob/main/videos/MIT15_071S17_Session_1.2.02_300k.mp4",
             "duration": 430
         }
     ]
