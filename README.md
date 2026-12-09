@@ -18,7 +18,7 @@ Mengambil semua list data kursus yang ada
                 "description": "Mempelajari sintaks dasar Dart sebagai bekal membangun aplikasi Flutter.",
                 "instructor": "Rina Wijaya",
                 "thumbnailUrl": "https://google.com",
-                "total_lessons": 8
+                "totalLessons": 8
             }, ...
         ]
     }
